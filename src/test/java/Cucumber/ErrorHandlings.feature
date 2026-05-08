@@ -21,5 +21,4 @@ Feature: Handling erros validations
       | username               | password    |
       | arakeric2@gmail.com    | Test@126    | 
     
-    
    

@@ -1,13 +1,8 @@
 package Framework;
 
 import org.testng.annotations.Test;
-
 import Testcomponents.Retry;
-
-import org.testng.AssertJUnit;
 import org.testng.Assert;
-import org.testng.annotations.Test;
-
 import Framework.PageObject.CartPage;
 import Framework.PageObject.ProductsCatalouges;
 import Testcomponents.BaseTest;

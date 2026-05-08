@@ -2,33 +2,17 @@ package Framework;
 
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
-import org.testng.AssertJUnit;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.interactions.Actions;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
-import org.testng.annotations.Test;
-
 import Framework.PageObject.CartPage;
 import Framework.PageObject.CheckoutPage;
-import Framework.PageObject.LoginPage;
 import Framework.PageObject.OrderPage;
 import Framework.PageObject.ProductsCatalouges;
 import Testcomponents.BaseTest;
-
-import java.io.File;
 import java.io.IOException;
-import java.time.Duration;
 import java.util.HashMap;
 import java.util.List;
 
-import org.apache.commons.io.FileUtils;
-import org.openqa.selenium.By;
-import org.openqa.selenium.OutputType;
-import org.openqa.selenium.TakesScreenshot;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
+
 
 public class OrderPlacement extends BaseTest{
 
@@ -68,22 +52,19 @@ public class OrderPlacement extends BaseTest{
 		
 		
 		
-//		@Test(dependsOnMethods= {"SubmitOrder"})
-//		public void Orders()
-//		{
-//			
-//			ProductsCatalouges productscatalouges = landingpage.Login("arakeric2@gmail.com", "Test@123");
-//			OrderPage orderpage = productscatalouges.orderNaviagte();
-//			Assert.assertTrue(orderpage.verifyOrderDisplay(productname));
-//			
-//			}
+		@Test(dependsOnMethods= {"SubmitOrder"})
+		public void Orders()
+		{
+			
+			ProductsCatalouges productscatalouges = landingpage.Login("arakeric2@gmail.com", "Test@123");
+			OrderPage orderpage = productscatalouges.orderNaviagte();
+			Assert.assertTrue(orderpage.verifyOrderDisplay(productname));
+			
+			}
 		
 		
 		
 	
-		
-		
-		
 		
 		
 		@DataProvider
