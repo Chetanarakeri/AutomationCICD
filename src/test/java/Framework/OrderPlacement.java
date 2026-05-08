@@ -21,31 +21,16 @@ public class OrderPlacement extends BaseTest{
 		@Test(dataProvider = "getData", groups = {"purchase"})
 		public void SubmitOrder(HashMap<String,String> input) throws IOException, InterruptedException {
 		
-		// Login to APP and get products list
 		ProductsCatalouges productscatalouges = landingpage.Login(input.get("email"), input.get("password"));
-		
 		productscatalouges.GetProducts();
-		
 		productscatalouges.GetProductName(input.get("product"));
-		
-		// Adding required products to cart and asserting added products
-		
 		productscatalouges.addToCart(input.get("product"));
-		
-		
-		
 		CartPage cartpage =  productscatalouges.Cart();
-		
-		
-		
 		boolean match = cartpage.verifycartproducts(input.get("product"));
-		
 		Assert.assertTrue(match);
-		// checking out and selecting country and placing order
 		CheckoutPage checkoutpage = cartpage.CheckOut();
 		checkoutpage.selectCountry();
 		String confirmationMesg = checkoutpage.SubmitOrder();
-		// Asserting successful order message 
 		Assert.assertTrue(confirmationMesg.equalsIgnoreCase("Thankyou for the order."));
 		
 		}
