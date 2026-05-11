@@ -35,10 +35,7 @@ public class CheckoutPage extends AbstractComponents{
 	@FindBy(css = ".hero-primary")
 	WebElement ConfirmText;
 	
-	
-	
 	By results = (By.cssSelector(".ta-results"));
-	
 	By text = (By.cssSelector(".hero-primary"));
 	
 	
@@ -73,11 +70,4 @@ public class CheckoutPage extends AbstractComponents{
 	}
 	
 	
-	
-	
-	
-	
-	
-	
-
 }

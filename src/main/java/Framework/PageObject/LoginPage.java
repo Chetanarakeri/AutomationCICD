@@ -1,6 +1,4 @@
 package Framework.PageObject;
-
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -19,9 +17,6 @@ public class LoginPage extends AbstractComponents {
 		PageFactory.initElements(driver, this);
 	}
 	
-
-
-	
 	@FindBy(id = "userEmail")
 	WebElement userEMail;
 	
@@ -37,12 +32,11 @@ public class LoginPage extends AbstractComponents {
 	
 	
 	
-	
 	public void GetLoginPage()
 	{
 		
 		driver.get("https://rahulshettyacademy.com/client/#/auth/login");
-	}
+		}
 	
 	public ProductsCatalouges Login(String email , String UserPassword)
 	{
@@ -52,15 +46,13 @@ public class LoginPage extends AbstractComponents {
 		LoginBtn.click();
 		ProductsCatalouges productscatalouges = new ProductsCatalouges(driver);
 		return productscatalouges;
-		
-	}
+		}
 	
 	public String GetError() {
 		
 		waitforWebelementToAppear(errromessage);
 		return errromessage.getText();
 		
-		
-	}
+		}
 	
 }

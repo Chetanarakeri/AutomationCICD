@@ -1,7 +1,6 @@
 package Framework.PageObject;
 
 import java.util.List;
-
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -23,8 +22,7 @@ public class ProductsCatalouges extends AbstractComponents {
 	}
 
 	
-//	List<WebElement> products = driver.findElements(By.cssSelector(".mb-3"));
-	
+
 	@FindBy(css = ".mb-3")
 	List<WebElement> products ;
 	
@@ -37,7 +35,7 @@ public class ProductsCatalouges extends AbstractComponents {
 	
 	
 	By tosteMessage = (By.id("toast-container"));
-//	By tosteMessage1 = (By.id("toast-container"));
+
 	
 	
 	public List<WebElement> GetProducts()

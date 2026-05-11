@@ -52,7 +52,7 @@ public class AbstractComponents {
 	
 	public void waitforElementdisappear(WebElement ele) throws InterruptedException
 	{
-		Thread.sleep(2000);
+		Thread.sleep(2000); // intentional due to purposeful APP implementation
 //		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
 //		wait.until(ExpectedConditions.invisibilityOf(ele));
 	}
@@ -76,8 +76,4 @@ public class AbstractComponents {
 	}
 
 	
-	
-	
-	
-
 }

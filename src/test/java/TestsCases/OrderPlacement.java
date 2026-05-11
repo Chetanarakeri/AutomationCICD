@@ -1,4 +1,4 @@
-package Framework;
+package TestsCases;
 
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
@@ -46,10 +46,6 @@ public class OrderPlacement extends BaseTest{
 			Assert.assertTrue(orderpage.verifyOrderDisplay(productname));
 			
 			}
-		
-		
-		
-	
 		
 		
 		@DataProvider

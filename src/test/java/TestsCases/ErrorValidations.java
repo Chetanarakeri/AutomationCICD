@@ -1,4 +1,4 @@
-package Framework;
+package TestsCases;
 
 import org.testng.annotations.Test;
 import Testcomponents.Retry;

@@ -25,21 +25,11 @@ WebDriver driver;
 	
 	By itemscart = (By.cssSelector(".cartSection h3"));
 	
-	
-	
 	@FindBy(css = ".cartSection h3")
 	List<WebElement> cartitems;
 	
 	@FindBy(xpath = "//button[text() = 'Checkout']")
 	WebElement checkoutbtn;
-	
-	
-	
-	
-//	driver.findElement(By.xpath("//button[text() = 'Checkout']")).click();
-	
-	
-
 	
 	
 	public List<WebElement> cartProducts()

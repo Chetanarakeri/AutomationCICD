@@ -5,9 +5,8 @@ import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 
 public class ExtentReportersNG {
 	
-//	ExtentReports extent;
-	
-	public static ExtentReports getReporterObject() {
+
+		public static ExtentReports getReporterObject() {
 	
 		String path = System.getProperty("user.dir")+"//reports//index.html";
 		
